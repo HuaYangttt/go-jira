@@ -1,0 +1,21 @@
+{
+  "base_commit": "515674ae0d3db404ad22d81c06c8da2aed624b87",
+  "base_commit_sha": "e8880eb25076e18451dd39c0060b2b0ae8bcfa89",
+  "branch": "code-review/e8880eb2-62ebca46f71c",
+  "buggy_files": [
+    "examples/create/main.go",
+    "go.sum"
+  ],
+  "case_id": "62ebca46f71c",
+  "code_base_b": "andygrunwald/go-jira",
+  "schema_version": 2,
+  "target_files": [
+    "examples/create/main.go",
+    "go.sum",
+    "issue.go",
+    "mocks/all_filters.json",
+    "mocks/role.json",
+    "organization_test.go",
+    "priority.go"
+  ]
+}
